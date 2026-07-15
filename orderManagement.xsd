@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           targetNamespace="http://example.com/OrderManagement"
+           xmlns="http://example.com/OrderManagement"
+           elementFormDefault="qualified">
+
+    <xs:element name="Order">
+        <xs:complexType>
+            <xs:sequence>
+
+                <xs:element name="OrderHeader">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="OrderNumber" type="xs:string"/>
+                            <xs:element name="OrderDate" type="xs:date"/>
+                            <xs:element name="CustomerID" type="xs:string"/>
+                            <xs:element name="CustomerName" type="xs:string"/>
+                        </xs:sequence>
+                    </xs:complexType>
+                </xs:element>
+
+                <xs:element name="OrderItems">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="Item" maxOccurs="unbounded">
+                                <xs:complexType>
+                                    <xs:sequence>
+                                        <xs:element name="ProductID" type="xs:string"/>
+                                        <xs:element name="ProductName" type="xs:string"/>
+                                        <xs:element name="Quantity" type="xs:int"/>
+                                        <xs:element name="UnitPrice" type="xs:decimal"/>
+                                        <xs:element name="TotalPrice" type="xs:decimal"/>
+                                    </xs:sequence>
+                                </xs:complexType>
+                            </xs:element>
+                        </xs:sequence>
+                    </xs:complexType>
+                </xs:element>
+
+                <xs:element name="Shipping">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="Address" type="xs:string"/>
+                            <xs:element name="City" type="xs:string"/>
+                            <xs:element name="Country" type="xs:string"/>
+                            <xs:element name="PostalCode" type="xs:string"/>
+                        </xs:sequence>
+                    </xs:complexType>
+                </xs:element>
+
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+</xs:schema>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Order>
+
+    <OrderHeader>
+        <OrderNumber>ORD10001</OrderNumber>
+        <OrderDate>2026-07-15</OrderDate>
+        <CustomerID>CUST100</CustomerID>
+        <CustomerName>John Smith</CustomerName>
+    </OrderHeader>
+
+    <OrderItems>
+
+        <Item>
+            <ProductID>P1001</ProductID>
+            <ProductName>Laptop</ProductName>
+            <Quantity>2</Quantity>
+            <UnitPrice>800.00</UnitPrice>
+            <TotalPrice>1600.00</TotalPrice>
+        </Item>
+
+        <Item>
+            <ProductID>P1002</ProductID>
+            <ProductName>Wireless Mouse</ProductName>
+            <Quantity>3</Quantity>
+            <UnitPrice>25.00</UnitPrice>
+            <TotalPrice>75.00</TotalPrice>
+        </Item>
+
+    </OrderItems>
+
+    <Shipping>
+        <Address>25 Main Street</Address>
+        <City>Kuwait City</City>
+        <Country>Kuwait</Country>
+        <PostalCode>13001</PostalCode>
+    </Shipping>
+
+</Order>
