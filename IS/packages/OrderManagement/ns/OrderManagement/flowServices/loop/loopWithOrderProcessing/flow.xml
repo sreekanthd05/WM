@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<FLOW VERSION="3.2" CLEANUP="true">
+
+  <!-- nodes -->
+
+<MAP TIMEOUT="" MODE="STANDALONE">
+  <COMMENT></COMMENT>
+</MAP>
+
+<LOOP TIMEOUT="" IN-ARRAY="/orders/Order/OrderItems/Item" OUT-ARRAY="/items/items">
+  <COMMENT></COMMENT>
+
+  <!-- nodes -->
+
+<MAP TIMEOUT="" MODE="STANDALONE">
+  <COMMENT></COMMENT>
+  <MAPTARGET>
+
+<Values version="2.0">
+  <record name="xml" javaclass="com.wm.util.Values">
+    <value name="node_type">record</value>
+    <value name="node_subtype">unknown</value>
+    <value name="is_public">false</value>
+    <value name="field_type">record</value>
+    <value name="field_dim">0</value>
+    <value name="nillable">true</value>
+    <value name="form_qualified">false</value>
+    <value name="is_global">false</value>
+    <array name="rec_fields" type="record" depth="1">
+      <record javaclass="com.wm.util.Values">
+        <value name="node_type">record</value>
+        <value name="node_subtype">unknown</value>
+        <value name="node_comment"></value>
+        <record name="node_hints" javaclass="com.wm.util.Values">
+          <value name="field_largerEditor">false</value>
+          <value name="field_password">false</value>
+        </record>
+        <value name="is_public">false</value>
+        <value name="field_name">orders</value>
+        <value name="field_type">recref</value>
+        <value name="field_dim">0</value>
+        <value name="wrapper_type">IData</value>
+        <value name="nillable">true</value>
+        <value name="form_qualified">false</value>
+        <value name="is_global">false</value>
+        <value name="rec_closed">true</value>
+        <value name="modifiable">true</value>
+        <value name="rec_ref">OrderManagement.docs:orderManagementXml</value>
+      </record>
+      <record javaclass="com.wm.util.Values">
+        <value name="node_type">record</value>
+        <value name="node_subtype">unknown</value>
+        <value name="node_comment"></value>
+        <record name="node_hints" javaclass="com.wm.util.Values">
+          <value name="field_largerEditor">false</value>
+          <value name="field_password">false</value>
+        </record>
+        <value name="is_public">false</value>
+        <value name="field_name">items</value>
+        <value name="field_type">recref</value>
+        <value name="field_dim">0</value>
+        <value name="wrapper_type">IData</value>
+        <value name="nillable">true</value>
+        <value name="form_qualified">false</value>
+        <value name="is_global">false</value>
+        <value name="rec_closed">true</value>
+        <value name="modifiable">true</value>
+        <value name="rec_ref">OrderManagement.docs:Items</value>
+      </record>
+    </array>
+    <value name="modifiable">true</value>
+  </record>
+</Values>
+</MAPTARGET>
+  <MAPSOURCE>
+
+<Values version="2.0">
+  <record name="xml" javaclass="com.wm.util.Values">
+    <value name="node_type">record</value>
+    <value name="node_subtype">unknown</value>
+    <value name="is_public">false</value>
+    <value name="field_type">record</value>
+    <value name="field_dim">0</value>
+    <value name="nillable">true</value>
+    <value name="form_qualified">false</value>
+    <value name="is_global">false</value>
+    <array name="rec_fields" type="record" depth="1">
+      <record javaclass="com.wm.util.Values">
+        <value name="node_type">record</value>
+        <value name="node_subtype">unknown</value>
+        <value name="node_comment"></value>
+        <record name="node_hints" javaclass="com.wm.util.Values">
+          <value name="field_largerEditor">false</value>
+          <value name="field_password">false</value>
+        </record>
+        <value name="is_public">false</value>
+        <value name="field_name">orders</value>
+        <value name="field_type">recref</value>
+        <value name="field_dim">0</value>
+        <value name="wrapper_type">IData</value>
+        <value name="nillable">true</value>
+        <value name="form_qualified">false</value>
+        <value name="is_global">false</value>
+        <value name="rec_closed">true</value>
+        <value name="modifiable">true</value>
+        <value name="rec_ref">OrderManagement.docs:orderManagementXml</value>
+      </record>
+      <record javaclass="com.wm.util.Values">
+        <value name="node_type">record</value>
+        <value name="node_subtype">unknown</value>
+        <value name="node_comment"></value>
+        <record name="node_hints" javaclass="com.wm.util.Values">
+          <value name="field_largerEditor">false</value>
+          <value name="field_password">false</value>
+        </record>
+        <value name="is_public">false</value>
+        <value name="field_name">items</value>
+        <value name="field_type">recref</value>
+        <value name="field_dim">0</value>
+        <value name="wrapper_type">IData</value>
+        <value name="nillable">true</value>
+        <value name="form_qualified">false</value>
+        <value name="is_global">false</value>
+        <value name="rec_closed">true</value>
+        <value name="modifiable">true</value>
+        <value name="rec_ref">OrderManagement.docs:Items</value>
+      </record>
+      <record javaclass="com.wm.util.Values">
+        <value name="node_type">unknown</value>
+        <value name="node_subtype">unknown</value>
+        <value name="is_public">false</value>
+        <value name="field_name">$iteration</value>
+        <value name="field_type">string</value>
+        <value name="field_dim">0</value>
+        <value name="nillable">true</value>
+        <value name="form_qualified">false</value>
+        <value name="is_global">false</value>
+      </record>
+    </array>
+    <value name="modifiable">true</value>
+  </record>
+</Values>
+</MAPSOURCE>
+
+  <!-- nodes -->
+
+<MAPCOPY FROM="/orders;4;0;OrderManagement.docs:orderManagementXml/Order;2;0/OrderItems;2;0/Item;2;0/ProductID;1;0" TO="/items;4;0;OrderManagement.docs:Items/items;2;0/ProductID;1;0">
+</MAPCOPY>
+
+<MAPCOPY FROM="/orders;4;0;OrderManagement.docs:orderManagementXml/Order;2;0/OrderItems;2;0/Item;2;0/ProductName;1;0" TO="/items;4;0;OrderManagement.docs:Items/items;2;0/ProductName;1;0">
+</MAPCOPY>
+
+<MAPCOPY FROM="/orders;4;0;OrderManagement.docs:orderManagementXml/Order;2;0/OrderItems;2;0/Item;2;0/Quantity;1;0" TO="/items;4;0;OrderManagement.docs:Items/items;2;0/Quantity;1;0">
+</MAPCOPY>
+
+<MAPCOPY FROM="/orders;4;0;OrderManagement.docs:orderManagementXml/Order;2;0/OrderItems;2;0/Item;2;0/UnitPrice;1;0" TO="/items;4;0;OrderManagement.docs:Items/items;2;0/UnitPrice;1;0">
+</MAPCOPY>
+
+<MAPCOPY FROM="/orders;4;0;OrderManagement.docs:orderManagementXml/Order;2;0/OrderItems;2;0/Item;2;0/TotalPrice;1;0" TO="/items;4;0;OrderManagement.docs:Items/items;2;0/TotalPrice;1;0">
+</MAPCOPY>
+
+<MAPCOPY FROM="/orders;4;0;OrderManagement.docs:orderManagementXml/Order;2;0/OrderHeader;2;0/OrderNumber;1;0" TO="/items;4;0;OrderManagement.docs:Items/items;2;0/OrderNumber;1;0">
+</MAPCOPY>
+
+<MAPCOPY FROM="/orders;4;0;OrderManagement.docs:orderManagementXml/Order;2;0/OrderHeader;2;0/OrderDate;1;0" TO="/items;4;0;OrderManagement.docs:Items/items;2;0/OrderDate;1;0">
+</MAPCOPY>
+
+<MAPCOPY FROM="/orders;4;0;OrderManagement.docs:orderManagementXml/Order;2;0/OrderHeader;2;0/CustomerID;1;0" TO="/items;4;0;OrderManagement.docs:Items/items;2;0/CustomerID;1;0">
+</MAPCOPY>
+
+<MAPCOPY FROM="/orders;4;0;OrderManagement.docs:orderManagementXml/Order;2;0/OrderHeader;2;0/CustomerName;1;0" TO="/items;4;0;OrderManagement.docs:Items/items;2;0/CustomerName;1;0">
+</MAPCOPY>
+
+<MAPCOPY FROM="/orders;4;0;OrderManagement.docs:orderManagementXml/Order;2;0/Shipping;2;0/Address;1;0" TO="/items;4;0;OrderManagement.docs:Items/items;2;0/Address;1;0">
+</MAPCOPY>
+
+<MAPCOPY FROM="/orders;4;0;OrderManagement.docs:orderManagementXml/Order;2;0/Shipping;2;0/City;1;0" TO="/items;4;0;OrderManagement.docs:Items/items;2;0/City;1;0">
+</MAPCOPY>
+
+<MAPCOPY FROM="/orders;4;0;OrderManagement.docs:orderManagementXml/Order;2;0/Shipping;2;0/Country;1;0" TO="/items;4;0;OrderManagement.docs:Items/items;2;0/Country;1;0">
+</MAPCOPY>
+
+<MAPCOPY FROM="/orders;4;0;OrderManagement.docs:orderManagementXml/Order;2;0/Shipping;2;0/PostalCode;1;0" TO="/items;4;0;OrderManagement.docs:Items/items;2;0/PostalCode;1;0">
+</MAPCOPY>
+
+<MAPCOPY FROM="/orders;4;0;OrderManagement.docs:orderManagementXml/Order;2;0/Shipping;2;0/MobileNumber;1;0" TO="/items;4;0;OrderManagement.docs:Items/items;2;0/MobileNumber;1;0">
+</MAPCOPY>
+</MAP>
+</LOOP>
+</FLOW>
