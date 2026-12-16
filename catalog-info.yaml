@@ -27,6 +27,8 @@ metadata:
       icon: github
     - url: https://github.com/sreekanthd05/WM/actions
       title: CI/CD Pipeline
+    - url: https://github.com/sreekanthd05/WM/pulls
+      title: Pull Requests
 
 spec:
   type: service
