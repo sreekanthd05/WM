@@ -12,7 +12,7 @@ metadata:
     E-commerce and SAP ERP.
 
   annotations:
-    github.com/project-slug: YOUR_GITHUB_USERNAME/WmOrderManagement
+    github.com/project-slug: sreekanthd05/WM
 
   tags:
     - webmethods
@@ -25,6 +25,8 @@ metadata:
     - url: https://github.com/sreekanthd05/WM
       title: GitHub Repository
       icon: github
+    - url: https://github.com/sreekanthd05/WM/actions
+      title: CI/CD Pipeline
 
 spec:
   type: service
