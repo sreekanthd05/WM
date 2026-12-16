@@ -1,9 +1,32 @@
 apiVersion: backstage.io/v1alpha1
 kind: Component
+
 metadata:
-  name: WM
+  name: wm-order-management
+
+  title: WmOrderManagement
+
+  description: >
+    webMethods 10.15 integration services
+    for processing customer orders between
+    E-commerce and SAP ERP.
+
   annotations:
-    github.com/project-slug: sreekanthd05/WM
+    github.com/project-slug: YOUR_GITHUB_USERNAME/WmOrderManagement
+
+  tags:
+    - webmethods
+    - integration
+    - sap
+    - rest
+    - order-management
+
+  links:
+    - url: https://github.com/YOUR_GITHUB_USERNAME/WmOrderManagement
+      title: GitHub Repository
+      icon: github
+
 spec:
-  type: other
-  lifecycle: unknown
+  type: service
+  lifecycle: production
+  owner: group:default/integration-team
