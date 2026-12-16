@@ -22,7 +22,7 @@ metadata:
     - order-management
 
   links:
-    - url: https://github.com/YOUR_GITHUB_USERNAME/WmOrderManagement
+    - url: https://github.com/sreekanthd05/WM
       title: GitHub Repository
       icon: github
 
