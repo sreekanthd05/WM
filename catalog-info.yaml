@@ -1,0 +1,9 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: WM
+  annotations:
+    github.com/project-slug: sreekanthd05/WM
+spec:
+  type: other
+  lifecycle: unknown
